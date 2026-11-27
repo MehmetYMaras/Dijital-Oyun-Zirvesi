@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijital Oyun Zirvesi 2026 | Satranç Turnuva Konsepti</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Arka Plan Animasyon Katmanları -->
+    <div class="arka-plan-sahnesi">
+        <div class="isik-haresi altin-hare"></div>
+        <div class="isik-haresi mavi-hare"></div>
+        <div class="isik-haresi zumrut-hare"></div>
+
+        <div class="mimari-tahta-izgarasi"></div>
+
+        <div class="hedef-kare kare-1"></div>
+        <div class="hedef-kare kare-2"></div>
+        <div class="hedef-kare kare-3"></div>
+        <div class="hedef-kare kare-4"></div>
+
+        <!-- Hareketli Taşlar -->
+        <div class="hareketli-tas at-hamlesi">
+            <span class="tas-figuru">♘</span>
+            <span class="tas-notasyon">2. Af3</span>
+        </div>
+
+        <div class="hareketli-tas fil-hamlesi">
+            <span class="tas-figuru">♗</span>
+            <span class="tas-notasyon">3. Fc4</span>
+        </div>
+
+        <div class="hareketli-tas kale-hamlesi">
+            <span class="tas-figuru">♖</span>
+            <span class="tas-notasyon">4. Ke1</span>
+        </div>
+
+        <div class="hareketli-tas vezir-hamlesi">
+            <span class="tas-figuru">♕</span>
+            <span class="tas-notasyon">5. Vh5</span>
+        </div>
+
+        <div class="hareketli-tas sah-hamlesi">
+            <span class="tas-figuru">♔</span>
+            <span class="tas-notasyon">0-0</span>
+        </div>
+
+        <div class="hareketli-tas piyon-hamlesi">
+            <span class="tas-figuru">♟</span>
+            <span class="tas-notasyon">1... e5</span>
+        </div>
+    </div>
+
+    <!-- Ana İçerik Alanı -->
+    <div class="turnuva-masasi-cerceve">
+
+        <div class="tahta-koordinat-seridi ust-serit">
+            <span>A</span><span>B</span><span>C</span><span>D</span>
+            <span>E</span><span>F</span><span>G</span><span>H</span>
+        </div>
+
+        <div class="turnuva-masasi">
+
+            <!-- Üst Başlık ve Adım Kartları -->
+            <header class="masa-ust-alan">
+                <div class="baslik-grubu">
+                    <div class="ust-kurum-satiri">
+                        <span class="kurum-rozeti">♔ OSTİM TEKNİK ÜNİVERSİTESİ</span>
+                        <span class="bolum-etiketi">BTMYO &bull; 28 ARALIK 2026</span>
+                    </div>
+                    <h1 class="ana-baslik">Dijital Oyun Zirvesi 2026</h1>
+                    <p class="alt-slogan">Hamleni Yap, Kodunu Geliştir, Oyun Dünyasında Yerini Al!</p>
+                </div>
+
+                <div class="acilis-hamleleri-grubu">
+                    <div class="hamle-karti">
+                        <div class="hamle-kart-ust">
+                            <span class="notasyon-kodu">1. e4</span>
+                            <span class="kare-koordinat">e4</span>
+                        </div>
+                        <span class="hamle-tas-ikon">♙</span>
+                        <span class="hamle-adim-adi">1. Kimlik</span>
+                    </div>
+
+                    <div class="hamle-karti">
+                        <div class="hamle-kart-ust">
+                            <span class="notasyon-kodu">2. Af3</span>
+                            <span class="kare-koordinat">f3</span>
+                        </div>
+                        <span class="hamle-tas-ikon">♘</span>
+                        <span class="hamle-adim-adi">2. İletişim</span>
+                    </div>
+
+                    <div class="hamle-karti aktif-hamle-karti">
+                        <div class="hamle-kart-ust">
+                            <span class="notasyon-kodu">3. Fc4</span>
+                            <span class="kare-koordinat">c4</span>
+                        </div>
+                        <span class="hamle-tas-ikon">♗</span>
+                        <span class="hamle-adim-adi">3. Rol</span>
+                    </div>
+
+                    <div class="hamle-karti">
+                        <div class="hamle-kart-ust">
+                            <span class="notasyon-kodu">4. 0-0</span>
+                            <span class="kare-koordinat">g1</span>
+                        </div>
+                        <span class="hamle-tas-ikon">♔</span>
+                        <span class="hamle-adim-adi">4. Onay</span>
+                    </div>
+                </div>
+            </header>
+
+            <main class="iki-sutun-duzen">
+
+                <!-- Sol Sütun: Tahta ve Program -->
+                <div class="sol-sutun">
+
+                    <section class="tahta-ve-saat-paneli">
+
+                        <!-- 8x8 Satranç Tahtası -->
+                        <div class="mini-tahta-cerceve">
+                            <div class="tahta-ust-harfler">
+                                <span>a</span><span>b</span><span>c</span><span>d</span><span>e</span><span>f</span><span>g</span><span>h</span>
+                            </div>
+
+                            <div class="tahta-orta-govde">
+                                <div class="tahta-yan-rakamlar">
+                                    <span>8</span><span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span>
+                                </div>
+
+                                <div class="mini-satranc-tahtasi">
+                                    <!-- 8. Yatay -->
+                                    <span class="kare acik-kare">♜</span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare">♝</span>
+                                    <span class="kare koyu-kare">♛</span>
+                                    <span class="kare acik-kare">♚</span>
+                                    <span class="kare koyu-kare">♝</span>
+                                    <span class="kare acik-kare">♞</span>
+                                    <span class="kare koyu-kare">♜</span>
+
+                                    <!-- 7. Yatay -->
+                                    <span class="kare koyu-kare">♟</span>
+                                    <span class="kare acik-kare">♟</span>
+                                    <span class="kare koyu-kare">♟</span>
+                                    <span class="kare acik-kare">♟</span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare">♟</span>
+                                    <span class="kare koyu-kare">♟</span>
+                                    <span class="kare acik-kare">♟</span>
+
+                                    <!-- 6. Yatay -->
+                                    <span class="kare acik-kare"></span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare">♞</span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare"></span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare"></span>
+                                    <span class="kare koyu-kare"></span>
+
+                                    <!-- 5. Yatay -->
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare"></span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare"></span>
+                                    <span class="kare koyu-kare">♟</span>
+                                    <span class="kare acik-kare"></span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare"></span>
+
+                                    <!-- 4. Yatay -->
+                                    <span class="kare acik-kare"></span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare vurgulanan-kare">♗</span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare vurgulanan-kare">♙</span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare"></span>
+                                    <span class="kare koyu-kare"></span>
+
+                                    <!-- 3. Yatay -->
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare"></span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare"></span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare vurgulanan-kare">♘</span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare"></span>
+
+                                    <!-- 2. Yatay -->
+                                    <span class="kare acik-kare">♙</span>
+                                    <span class="kare koyu-kare">♙</span>
+                                    <span class="kare acik-kare">♙</span>
+                                    <span class="kare koyu-kare">♙</span>
+                                    <span class="kare acik-kare"></span>
+                                    <span class="kare koyu-kare">♙</span>
+                                    <span class="kare acik-kare">♙</span>
+                                    <span class="kare koyu-kare">♙</span>
+
+                                    <!-- 1. Yatay -->
+                                    <span class="kare koyu-kare">♖</span>
+                                    <span class="kare acik-kare">♘</span>
+                                    <span class="kare koyu-kare">♗</span>
+                                    <span class="kare acik-kare">♕</span>
+                                    <span class="kare koyu-kare">♔</span>
+                                    <span class="kare acik-kare"></span>
+                                    <span class="kare koyu-kare"></span>
+                                    <span class="kare acik-kare">♖</span>
+                                </div>
+                            </div>
+
+                            <span class="tahta-alt-etiket">İtalyan Açılışı &bull; C50</span>
+                        </div>
+
+                        <!-- Dijital Saat ve Bilgi Alanı -->
+                        <div class="saat-ve-bilgi-kolonu">
+                            <div class="dijital-satranc-saati">
+                                <div class="saat-bolmesi aktif-saat">
+                                    <span class="saat-oyuncu">♔ BAŞLANGIÇ</span>
+                                    <strong class="saat-sure">10:00</strong>
+                                </div>
+                                <div class="saat-ayrac">:</div>
+                                <div class="saat-bolmesi">
+                                    <span class="saat-oyuncu">♚ BİTİŞ</span>
+                                    <strong class="saat-sure">15:00</strong>
+                                </div>
+                            </div>
+
+                            <div class="hamle-gecmisi-seridi">
+                                <span class="gecmis-baslik">HAMLELER:</span>
+                                <span class="hamle-chip">1. e4 e5</span>
+                                <span class="hamle-chip">2. Af3 Ac6</span>
+                                <span class="hamle-chip aktif-chip">3. Fc4</span>
+                            </div>
+
+                            <p class="durum-aciklama-metni">
+                                <strong>SIRA SENDE:</strong> Açılış hamleleri yapıldı. Etkinliğe katılmak için sağdaki <strong>Kayıt Formunu</strong> doldurabilirsin.
+                            </p>
+
+                            <div class="turnuva-ozet-rozetleri">
+                                <span class="ozet-rozet">♟ 3 Oturum</span>
+                                <span class="ozet-rozet">🏛️ Ana Konferans Salonu</span>
+                            </div>
+                        </div>
+
+                    </section>
+
+                    <!-- Etkinlik Programı Tablosu -->
+                    <section class="turnuva-karti program-karti">
+                        <div class="kart-ic-cerceve">
+
+                            <span class="kart-filigran">♕</span>
+
+                            <div class="kart-baslik-bandi">
+                                <div class="kart-baslik-sol">
+                                    <span class="kose-tas-amblem">♕</span>
+                                    <div>
+                                        <h2 class="kart-baslik">Etkinlik Programı</h2>
+                                        <p class="kart-alt-aciklama">Günlük Oturum ve Konuşma Takvimi</p>
+                                    </div>
+                                </div>
+                                <span class="turnuva-tur-etiketi">3 OTURUM &bull; 28 ARALIK</span>
+                            </div>
+
+                            <div class="notasyon-sutun-seridi">
+                                <span>a</span><span>b</span><span>c</span><span>d</span>
+                                <span>e</span><span>f</span><span>g</span><span>h</span>
+                            </div>
+
+                            <table class="notasyon-program-tablosu">
+                                <thead>
+                                    <tr>
+                                        <th>HAMLE</th>
+                                        <th>SAAT</th>
+                                        <th>OTURUM KONUSU</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="hamle-hucre">1. e4</td>
+                                        <td><span class="saat-etiket-hapi">♟ 10:00</span></td>
+                                        <td>
+                                            <strong>Açılış Oturumu:</strong> Ostim Teknik Üniversitesi ve Dijital Oyun Zirvesi 2026 Tanıtımı
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="hamle-hucre">2. Af3</td>
+                                        <td><span class="saat-etiket-hapi">♞ 13:30</span></td>
+                                        <td>
+                                            <strong>Geliştirme:</strong> Unity ve Unreal Engine ile Oyun Geliştirme Süreçleri ve İpuçları
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="hamle-hucre">3. 0-0</td>
+                                        <td><span class="saat-etiket-hapi">♚ 15:00</span></td>
+                                        <td>
+                                            <strong>Kapanış Paneli:</strong> Bağımsız Oyun Stüdyoları ve Kariyer Fırsatları
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <div class="notasyon-alt-serit">
+                                <span>● Cebirsel Notasyon</span>
+                                <span>● Katılım Sertifikalı</span>
+                                <span class="acik-durum-etiket">● Kayıtlar Açık</span>
+                            </div>
+
+                        </div>
+                    </section>
+
+                </div>
+
+                <!-- Sağ Sütun: Kayıt Formu -->
+                <section class="turnuva-karti kayit-karti">
+                    <div class="kart-ic-cerceve">
+
+                        <span class="kart-filigran">♔</span>
+                        <span class="ucretsiz-turnuva-muhru">ÜCRETSİZ</span>
+
+                        <div class="kart-baslik-bandi kayit-baslik-bosluk">
+                            <div class="kart-baslik-sol">
+                                <span class="kose-tas-amblem">♔</span>
+                                <div>
+                                    <h2 class="kart-baslik">Zirve Kayıt Masası</h2>
+                                    <p class="kart-alt-aciklama">Katılımcı Başvuru Formu</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Katılımcı Kayıt Formu -->
+                        <form action="#" method="POST" class="satranc-kayit-formu">
+
+                            <!-- Ad Soyad -->
+                            <div class="form-hamle-grubu">
+                                <div class="etiket-ust-bilgi">
+                                    <label for="oyuncu-ad-soyad" class="girdi-baslik">Adınız ve Soyadınız</label>
+                                    <span class="hamle-durum-rozeti">1. Hamle &bull; Zorunlu</span>
+                                </div>
+                                <p class="girdi-aciklama">Katılım belgenizde yer alacak ad ve soyadınız</p>
+                                <div class="ikonlu-girdi-kapsayici">
+                                    <span class="girdi-sol-tas">♙</span>
+                                    <input
+                                        type="text"
+                                        id="oyuncu-ad-soyad"
+                                        name="ad_soyad"
+                                        class="satranc-metin-girdisi"
+                                        placeholder="Örn: Mehmet Yasin Maraş"
+                                        required
+                                    >
+                                </div>
+                                <span class="girdi-alt-ipucu">Lütfen ad ve soyadınızı eksiksiz giriniz.</span>
+                            </div>
+
+                            <!-- E-posta -->
+                            <div class="form-hamle-grubu">
+                                <div class="etiket-ust-bilgi">
+                                    <label for="oyuncu-eposta" class="girdi-baslik">E-posta Adresiniz</label>
+                                    <span class="hamle-durum-rozeti">2. Hamle &bull; Zorunlu</span>
+                                </div>
+                                <p class="girdi-aciklama">Giriş QR kodunuz ve program detayları bu adrese gönderilecektir</p>
+                                <div class="ikonlu-girdi-kapsayici">
+                                    <span class="girdi-sol-tas">♘</span>
+                                    <input
+                                        type="email"
+                                        id="oyuncu-eposta"
+                                        name="eposta"
+                                        class="satranc-metin-girdisi"
+                                        placeholder="250408412@ostimteknik.edu.tr"
+                                        required
+                                    >
+                                </div>
+                                <span class="girdi-alt-ipucu">Geçerli bir e-posta adresi giriniz.</span>
+                            </div>
+
+                            <!-- Katılımcı Türü -->
+                            <div class="form-hamle-grubu">
+                                <div class="etiket-ust-bilgi">
+                                    <span class="girdi-baslik">Katılımcı Türü</span>
+                                    <span class="hamle-durum-rozeti">3. Hamle &bull; Tek Seçim</span>
+                                </div>
+                                <p class="girdi-aciklama">Etkinliğe hangi unvanla katılacağınızı seçiniz</p>
+
+                                <div class="tas-secim-izgarasi">
+
+                                    <div class="tas-kart-secenek">
+                                        <input type="radio" id="rol-ogrenci" name="katilimci_turu" value="Öğrenci" class="rol-radio" required>
+                                        <label for="rol-ogrenci" class="satranc-rol-karti">
+                                            <div class="rol-kart-tepe">
+                                                <span class="kare-etiket">d2</span>
+                                                <span class="puan-etiket">1 Puan</span>
+                                            </div>
+                                            <div class="tas-madalyon">♙</div>
+                                            <strong class="rol-baslik">Öğrenci</strong>
+                                            <span class="rol-aciklama">Üniversite / Lise</span>
+                                            <span class="rol-durum-seridi">Piyon</span>
+                                        </label>
+                                    </div>
+
+                                    <div class="tas-kart-secenek">
+                                        <input type="radio" id="rol-gelistirici" name="katilimci_turu" value="Geliştirici" class="rol-radio" required>
+                                        <label for="rol-gelistirici" class="satranc-rol-karti">
+                                            <div class="rol-kart-tepe">
+                                                <span class="kare-etiket">g1</span>
+                                                <span class="puan-etiket">3 Puan</span>
+                                            </div>
+                                            <div class="tas-madalyon">♘</div>
+                                            <strong class="rol-baslik">Geliştirici</strong>
+                                            <span class="rol-aciklama">Stüdyo / Bağımsız</span>
+                                            <span class="rol-durum-seridi">At</span>
+                                        </label>
+                                    </div>
+
+                                    <div class="tas-kart-secenek">
+                                        <input type="radio" id="rol-akademisyen" name="katilimci_turu" value="Akademisyen" class="rol-radio" required>
+                                        <label for="rol-akademisyen" class="satranc-rol-karti">
+                                            <div class="rol-kart-tepe">
+                                                <span class="kare-etiket">e1</span>
+                                                <span class="puan-etiket">&infin; Şah</span>
+                                            </div>
+                                            <div class="tas-madalyon">♔</div>
+                                            <strong class="rol-baslik">Akademisyen</strong>
+                                            <span class="rol-aciklama">Eğitim / Araştırma</span>
+                                            <span class="rol-durum-seridi">Şah</span>
+                                        </label>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Gönder Butonu -->
+                            <div class="saat-buton-kapsayici">
+                                <input type="checkbox" id="onay-kutusu" class="gizli-onay">
+
+                                <button type="submit" class="mekanik-saat-butonu buton-uyari">
+                                    <span class="buton-sol-ikon" aria-hidden="true">⏱</span>
+                                    <span class="buton-ana-metin">Saate Bas ve Hamleyi Onayla (Kayıt Ol)</span>
+                                    <span class="buton-sag-ikon" aria-hidden="true">♔</span>
+                                </button>
+
+                                <label for="onay-kutusu" class="mekanik-saat-butonu buton-onay">
+                                    <span class="buton-sol-ikon" aria-hidden="true">⏱</span>
+                                    <span class="buton-ana-metin">Saate Bas ve Hamleyi Onayla (Kayıt Ol)</span>
+                                    <span class="buton-sag-ikon" aria-hidden="true">♔</span>
+                                </label>
+
+                                <!-- Kayıt Başarılı Ekranı -->
+                                <div class="onay-ekrani">
+                                    <div class="onay-kutusu">
+                                        <h3>✓ Kayıt Başarılı!</h3>
+                                        <p>Dijital Oyun Zirvesi 2026 turnuva kaydınız başarıyla alınmıştır.</p>
+                                        <label for="onay-kutusu" class="onay-kapat-btn">Tamam</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </form>
+                    </div>
+                </section>
+
+            </main>
+
+            <!-- Alt Bilgi -->
+            <footer class="masa-alt-kunye">
+                <p>Bilişim Teknolojileri Meslek Yüksekokulu (BTMYO) &bull; Dijital Oyun Zirvesi 2026</p>
+                <p>&copy; 2026 OSTİM Teknik Üniversitesi &bull; Hazırlayan: <strong>Mehmet Yasin Maraş - 250408412</strong></p>
+            </footer>
+
+        </div>
+
+        <div class="tahta-koordinat-seridi alt-serit">
+            <span>A</span><span>B</span><span>C</span><span>D</span>
+            <span>E</span><span>F</span><span>G</span><span>H</span>
+        </div>
+
+    </div>
+
+</body>
+</html>
